@@ -1,0 +1,9 @@
+node_modules/
+dist/
+server/data/
+.vercel/
+*.log
+.env
+.env.local
+.env.*.local
+.DS_Store
